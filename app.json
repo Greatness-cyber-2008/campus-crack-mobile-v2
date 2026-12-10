@@ -1,6 +1,6 @@
 {
   "expo": {
-    "name": "campuscrack",
+    "name": "CampusCrack",
     "slug": "campuscrack",
     "version": "1.0.0",
     "orientation": "portrait",
@@ -8,9 +8,11 @@
     "scheme": "campuscrack",
     "userInterfaceStyle": "automatic",
     "ios": {
+      "bundleIdentifier": "ng.com.campuscrack.app",
       "icon": "./assets/expo.icon"
     },
     "android": {
+      "package": "ng.com.campuscrack.app",
       "adaptiveIcon": {
         "backgroundColor": "#E6F4FE",
         "foregroundImage": "./assets/images/android-icon-foreground.png",
@@ -20,7 +22,7 @@
       "predictiveBackGestureEnabled": false
     },
     "web": {
-      "output": "server",
+      "output": "single",
       "favicon": "./assets/images/favicon.png"
     },
     "plugins": [
@@ -32,7 +34,8 @@
           "image": "./assets/images/splash-icon.png",
           "imageWidth": 76
         }
-      ]
+      ],
+      "expo-secure-store"
     ],
     "experiments": {
       "typedRoutes": true,
